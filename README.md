@@ -6,7 +6,7 @@
 
 I wrote a trading rulebook (about 24,000 words) and wanted an audio edition I could review away from a screen. This is the pipeline I use to build it: it rewrites written text into speakable text, renders each chapter with a local model, normalizes loudness, and joins chapters into parts with chapter markers that podcast and audiobook players can jump between.
 
-The book itself is not in this repo. [examples/sample.md](examples/sample.md) is a short stand-in you can build in about two minutes.
+Read and hear it: [samples/](samples/) holds the book's opening through the Quick glossary, as text and as the matching 8 minutes of audio (synthetic voice, all rights reserved). The full book is not in this repo. [examples/sample.md](examples/sample.md) is a short stand-in manuscript you can build yourself in about two minutes.
 
 ## How it works
 
@@ -82,7 +82,7 @@ tests/                       27 unit tests
 
 ## License
 
-Code: MIT. The Kokoro model weights are Apache 2.0, published by their authors.
+Code: MIT. The text and audio in `samples/` are not covered by the MIT license: they are © 2026 Stephen Collins, all rights reserved (see [samples/README.md](samples/README.md)). The Kokoro model weights are Apache 2.0, published by their authors.
 
 ---
 

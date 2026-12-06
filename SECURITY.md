@@ -19,5 +19,5 @@ This tool reads a local Markdown file and writes local audio files. The realisti
 
 ## What this repo leaves out on purpose
 
-- The manuscript and the finished audio files. They are not needed to review or run the code.
+- The full manuscript and the full audio edition. Only the opening, through the Quick glossary, is published in `samples/`.
 - Model files. They are downloaded and verified by `scripts/fetch_models.sh` rather than committed.
