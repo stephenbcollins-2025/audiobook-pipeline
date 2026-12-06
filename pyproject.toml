@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "audiobook-pipeline"
+version = "1.0.0"
+description = "Markdown manuscript to a chaptered, loudness-normalized audiobook with a local TTS model"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Stephen Collins"}]
+requires-python = ">=3.10"
+dependencies = [
+  "kokoro-onnx==0.6.1",
+  "soundfile>=0.12",
+  "numpy>=1.26",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6", "pip-audit>=2.7"]
+
+[project.scripts]
+audiobook = "audiobook.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 110
