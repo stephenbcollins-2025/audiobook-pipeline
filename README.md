@@ -2,11 +2,18 @@
 
 [![CI](https://github.com/stephenbcollins-2025/audiobook-pipeline/actions/workflows/ci.yml/badge.svg)](https://github.com/stephenbcollins-2025/audiobook-pipeline/actions/workflows/ci.yml)
 
-**Turns a Markdown manuscript into a chaptered, loudness-normalized audiobook, using a text-to-speech model that runs offline on your own machine.**
+**Turns a Markdown manuscript into a chaptered, loudness-normalized audiobook with a text-to-speech model that runs fully offline, built with supply-chain controls: SHA-256-pinned model files, no shell calls, pip-audit and gitleaks in CI.**
 
-I wrote a trading rulebook (about 24,000 words) and wanted an audio edition I could review away from a screen. This is the pipeline I use to build it: it rewrites written text into speakable text, renders each chapter with a local model, normalizes loudness, and joins chapters into parts with chapter markers that podcast and audiobook players can jump between.
+| Control | Why it matters |
+|---|---|
+| Model and voice files verified against pinned SHA-256 hashes before loading | A swapped or tampered model is refused |
+| Offline after a one-time download; no API keys | Nothing to leak; the manuscript never leaves the machine |
+| Every ffmpeg call takes an argument list, never a shell string; metadata is escaped | A chapter title can't become a command |
+| `pip-audit` and gitleaks on every push; 27 tests | Vulnerable dependencies and committed secrets fail the build |
 
-Read and hear it: [samples/](samples/) holds the book's opening through the Quick glossary, as text and as the matching 8 minutes of audio (synthetic voice, all rights reserved). The full book is not in this repo. [examples/sample.md](examples/sample.md) is a short stand-in manuscript you can build yourself in about two minutes.
+I built it to produce the audio edition of a 24,000-word book I wrote. [examples/sample.md](examples/sample.md) is a short stand-in manuscript you can build yourself in about two minutes; [samples/](samples/) holds a short excerpt of the real book as text and audio (synthetic voice, all rights reserved).
+
+> Initial version published Dec 2026; development continues in the open.
 
 ## How it works
 
