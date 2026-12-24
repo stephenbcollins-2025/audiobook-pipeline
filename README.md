@@ -93,5 +93,5 @@ Code: MIT. The text and audio in `samples/` are not covered by the MIT license: 
 
 ---
 
-**Stephen Collins**: cybersecurity and cloud security professional (CompTIA Security+, A+, Google Cybersecurity). Nashville, TN.
+**Stephen Collins**: security educator and customer success professional (CompTIA Security+, A+, Google Cybersecurity). Nashville, TN.
 [LinkedIn](https://linkedin.com/in/stephen-b-collins) · [GitHub](https://github.com/stephenbcollins-2025)
